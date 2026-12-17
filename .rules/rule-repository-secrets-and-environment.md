@@ -211,6 +211,10 @@ For serverless deployments:
 
 ### 2.6 Managed services such as Firebase and Supabase
 
+For Firebase-specific administrative automation, credential handling, claims,
+Security Rules, App Check, and Firebase Admin SDK usage, apply
+`rule-firebase-admin-and-claims.md` as an additional mandatory rule.
+
 The frontend may use provider-provided public keys and project configuration,
 provided authorization is enforced by the provider's backend policies.
 
